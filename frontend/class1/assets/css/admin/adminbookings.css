@@ -1,0 +1,83 @@
+.status-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.status-tabs button {
+    border: 1.5px solid #e1e3e8;
+    background: var(--white);
+    padding: 9px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    color: var(--text);
+    transition: all 0.2s;
+}
+
+.status-tabs button span {
+    background: #f1f2f4;
+    padding: 1px 8px;
+    border-radius: 10px;
+    margin-left: 6px;
+    font-size: 12px;
+}
+
+.status-tabs button:hover {
+    border-color: var(--gold);
+}
+
+.status-tabs button.active {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: var(--white);
+}
+
+.status-tabs button.active span {
+    background: var(--gold);
+    color: var(--white);
+}
+
+.modal.wide {
+    max-width: 760px;
+}
+
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fbf7ee;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+}
+
+.total-box span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.total-box strong {
+    font-size: 20px;
+    color: var(--gold-dark);
+}
+
+.status-select.s-pending {
+    color: #b7791f;
+}
+
+.status-select.s-confirmed {
+    color: var(--green);
+}
+
+.status-select.s-checked_in {
+    color: var(--blue);
+}
+
+.status-select.s-checked_out {
+    color: #5b6270;
+}
+
+.status-select.s-cancelled {
+    color: var(--red);
+}

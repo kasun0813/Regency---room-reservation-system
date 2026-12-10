@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/userProfile.css">
+</head>
+<body class="solid-nav">
+
+<div id="navbar"></div>
+
+<main class="container profile-page">
+
+    <section class="profile-header card">
+        <div class="profile-cover"></div>
+        <div class="profile-row">
+            <div class="big-avatar" id="avatar">U</div>
+            <div class="profile-name">
+                <h1 id="profileName">Loading...</h1>
+                <p id="profileEmail"></p>
+                <div class="tags" id="profileTags"></div>
+            </div>
+            <a href="usereditprofile.html" class="btn btn-outline"><i class="fa-solid fa-pen"></i> Edit Profile</a>
+        </div>
+    </section>
+
+    <section class="stats-grid">
+        <div class="stat card"><i class="fa-regular fa-calendar-check"></i><strong id="statBookings">0</strong><span>Bookings</span></div>
+        <div class="stat card"><i class="fa-solid fa-moon"></i><strong id="statNights">0</strong><span>Nights Stayed</span></div>
+        <div class="stat card"><i class="fa-solid fa-wallet"></i><strong id="statSpent">Rs. 0</strong><span>Total Spent</span></div>
+        <div class="stat card"><i class="fa-solid fa-award"></i><strong id="statLevel">Silver</strong><span>Member Level</span></div>
+    </section>
+
+    <div class="profile-grid">
+        <section>
+            <div class="block-head">
+                <h2>Next Stay</h2>
+            </div>
+            <div id="nextStay"></div>
+
+            <div class="block-head">
+                <h2>Recent Bookings</h2>
+                <a href="userbookings.html">View all <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="recent card" id="recentList"></div>
+        </section>
+
+        <aside>
+            <div class="info-box card">
+                <h3>Account Details</h3>
+                <p><span>First Name</span><strong id="infoFirst">-</strong></p>
+                <p><span>Last Name</span><strong id="infoLast">-</strong></p>
+                <p><span>Phone</span><strong id="infoPhone">-</strong></p>
+                <p><span>Member Since</span><strong id="infoSince">-</strong></p>
+            </div>
+            <div class="info-box card dark">
+                <h3>Need Help?</h3>
+                <p class="help-text">Our front desk is available 24 hours a day for any request.</p>
+                <a href="contactus.html" class="btn btn-gold btn-block">Contact Us</a>
+            </div>
+            <button class="btn btn-light btn-block" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </aside>
+    </div>
+</main>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/userprofile.js"></script>
+</body>
+</html>

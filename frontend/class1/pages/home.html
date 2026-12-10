@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Regency | Luxury Beach Hotel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/home.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<header class="hero">
+    <div class="slide active" style="background-image: url('https://wallpapershome.com/images/pages/pic_h/2866.jpg')"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1724873299564-21a9d0dfa9e7?q=80&w=1974&auto=format&fit=crop')"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=1170&auto=format&fit=crop')"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1600618528240-fb9fc964b853?q=80&w=1170&auto=format&fit=crop')"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <p class="hero-subtitle"><span></span> Luxury Beach Hotel &middot; Galle</p>
+        <h1>An Address You'll Want <br>to <em>Keep to Yourself</em></h1>
+        <p class="hero-desc">Quietly luxurious rooms, an infinity pool and candle-lit dinners by the ocean. Your perfect escape starts here.</p>
+        <div class="hero-buttons">
+            <a href="viewrooms.html" class="btn btn-gold">Explore Rooms <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="aboutus.html" class="btn btn-glass"><i class="fa-solid fa-play"></i> Our Story</a>
+        </div>
+    </div>
+
+    <button class="slider-arrow prev" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider-arrow next" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+
+    <div class="slider-dots">
+        <button class="dot active" onclick="goToSlide(0)"></button>
+        <button class="dot" onclick="goToSlide(1)"></button>
+        <button class="dot" onclick="goToSlide(2)"></button>
+        <button class="dot" onclick="goToSlide(3)"></button>
+    </div>
+
+    <div class="slide-number"><strong id="slideNumber">01</strong> / 04</div>
+</header>
+
+<section class="search-section">
+    <form class="search-bar" id="searchForm">
+        <div class="search-field">
+            <i class="fa-regular fa-calendar"></i>
+            <div>
+                <label>Check In</label>
+                <input type="date" id="checkIn" required>
+            </div>
+        </div>
+        <div class="search-field">
+            <i class="fa-regular fa-calendar-check"></i>
+            <div>
+                <label>Check Out</label>
+                <input type="date" id="checkOut" required>
+            </div>
+        </div>
+        <div class="search-field">
+            <i class="fa-solid fa-user-group"></i>
+            <div>
+                <label>Guests</label>
+                <select id="guests">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+            </div>
+        </div>
+        <button type="submit" class="btn btn-gold">Find a Room</button>
+    </form>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="feature-grid">
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <h4>Heart of the City</h4>
+                <p>Walking distance to Galle Fort, beaches and cafes.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-bed"></i></div>
+                <h4>Luxury & Comfort</h4>
+                <p>Modern rooms fully equipped for a relaxing stay.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                <h4>Friendly Staff</h4>
+                <p>Our team is here for you 24 hours a day.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fa-solid fa-tag"></i></div>
+                <h4>Best Prices</h4>
+                <p>Book direct for the best rates and offers.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section about-section">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="../assets/images/4.jpg" alt="Hotel lobby" class="about-main">
+            <img src="../assets/images/11.jpg" alt="Pool" class="about-small">
+            <div class="experience-badge">
+                <strong>12+</strong>
+                <span>Years of<br>Luxury</span>
+            </div>
+        </div>
+        <div class="about-text">
+            <span class="eyebrow">Welcome to The Regency</span>
+            <h2>A Coastal Retreat <br>Built Around <em>You</em></h2>
+            <p>For over a decade we have welcomed travellers from around the world. From airport pickup to a candle-lit dinner on the beach, our team takes care of every little detail.</p>
+            <div class="about-points">
+                <div><i class="fa-solid fa-mug-hot"></i><span>Free breakfast</span></div>
+                <div><i class="fa-solid fa-wifi"></i><span>Fast Wi-Fi</span></div>
+                <div><i class="fa-solid fa-water-ladder"></i><span>Infinity pool</span></div>
+                <div><i class="fa-solid fa-van-shuttle"></i><span>Airport pickup</span></div>
+            </div>
+            <div class="about-footer">
+                <a href="aboutus.html" class="btn">Discover More</a>
+                <div class="call-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <small>Call for booking</small>
+                        <strong>+94 91 222 3344</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section rooms-section">
+    <div class="container">
+        <div class="section-top">
+            <div>
+                <span class="eyebrow">Rooms & Suites</span>
+                <h2>Our Featured Rooms</h2>
+            </div>
+            <a href="viewrooms.html" class="btn btn-outline">View All Rooms</a>
+        </div>
+        <div class="room-grid" id="featuredRooms">
+            <div class="loader">Loading rooms...</div>
+        </div>
+    </div>
+</section>
+
+<section class="stats-band">
+    <div class="container stats-grid">
+        <div><i class="fa-solid fa-bed"></i><strong class="counter" data-target="48">0</strong><span>Luxury Rooms</span></div>
+        <div><i class="fa-solid fa-face-smile"></i><strong class="counter" data-target="9500">0</strong><span>Happy Guests</span></div>
+        <div><i class="fa-solid fa-user-tie"></i><strong class="counter" data-target="120">0</strong><span>Staff Members</span></div>
+        <div><i class="fa-solid fa-trophy"></i><strong class="counter" data-target="15">0</strong><span>Awards Won</span></div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Experiences</span>
+            <h2>More Than Just a Stay</h2>
+            <p>Relax, explore and enjoy everything The Regency has to offer.</p>
+        </div>
+        <div class="experience-grid">
+            <div class="experience-card big">
+                <img src="../assets/images/12.jpg" alt="Spa">
+                <div class="experience-info">
+                    <span>Wellness</span>
+                    <h3>Spa & Ayurveda</h3>
+                    <p>Traditional treatments, yoga and ocean-view relaxation.</p>
+                </div>
+            </div>
+            <div class="experience-card">
+                <img src="../assets/images/1.jpg" alt="Pool">
+                <div class="experience-info">
+                    <span>Leisure</span>
+                    <h3>Infinity Pool</h3>
+                </div>
+            </div>
+            <div class="experience-card">
+                <img src="../assets/images/3.jpg" alt="Service">
+                <div class="experience-info">
+                    <span>Service</span>
+                    <h3>24/7 Concierge</h3>
+                </div>
+            </div>
+            <div class="experience-card wide">
+                <img src="../assets/images/11.jpg" alt="Beach">
+                <div class="experience-info">
+                    <span>Dining</span>
+                    <h3>Dinner by the Beach</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section reviews-section">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Guest Reviews</span>
+            <h2>What Our Guests Say</h2>
+        </div>
+        <div class="review-grid" id="reviewList"></div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cta">
+            <div>
+                <span class="eyebrow">Special Offer</span>
+                <h2>Get 15% Off Your First Stay</h2>
+                <p>Book directly with us and enjoy free breakfast and free cancellation.</p>
+            </div>
+            <a href="viewrooms.html" class="btn btn-gold">Book Your Stay <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/home.js"></script>
+</body>
+</html>

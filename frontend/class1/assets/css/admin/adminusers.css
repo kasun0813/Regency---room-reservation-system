@@ -1,0 +1,47 @@
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-cell .avatar {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.user-cell .avatar.admin-av {
+    background: var(--dark);
+}
+
+.you-tag {
+    font-size: 10px;
+    background: var(--gold);
+    color: var(--white);
+    padding: 1px 7px;
+    border-radius: 8px;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+tr.blocked-row td {
+    opacity: 0.6;
+}
+
+tr.blocked-row td:last-child, tr.blocked-row td:nth-last-child(2) {
+    opacity: 1;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f1f4;
+    font-size: 14px;
+}
+
+.history-item small {
+    display: block;
+    color: var(--muted);
+}

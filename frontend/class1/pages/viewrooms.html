@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/viewroom.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<section class="page-banner" style="background-image: url('../assets/images/10.jpg')">
+    <div>
+        <span class="eyebrow">Stay With Us</span>
+        <h1>Rooms & Suites</h1>
+        <p>Find the perfect room for your getaway</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="date-note" id="dateNote"></div>
+
+        <div class="filter-bar card">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search by type, number or description...">
+            </div>
+            <select id="guestFilter" class="form-control">
+                <option value="0">Any guests</option>
+                <option value="1">1+ guests</option>
+                <option value="2">2+ guests</option>
+                <option value="3">3+ guests</option>
+                <option value="4">4+ guests</option>
+            </select>
+            <select id="sortSelect" class="form-control">
+                <option value="default">Sort: Recommended</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="capacity">Capacity</option>
+            </select>
+        </div>
+
+        <div class="filter-row">
+            <div class="tabs" id="typeTabs"></div>
+            <div class="price-filter">
+                <label>Max price: <strong id="priceLabel"></strong></label>
+                <input type="range" id="priceRange" min="0" max="100000" step="1000">
+            </div>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+
+        <div class="room-grid" id="roomGrid">
+            <div class="loader">Loading rooms...</div>
+        </div>
+    </div>
+</section>
+
+<div class="modal-overlay" id="roomModal">
+    <div class="modal room-modal">
+        <button class="modal-close" onclick="closeModal('roomModal')"><i class="fa-solid fa-xmark"></i></button>
+        <div id="roomModalBody"></div>
+    </div>
+</div>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/viewRoom.js"></script>
+</body>
+</html>

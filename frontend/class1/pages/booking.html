@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/booking.css">
+</head>
+<body class="solid-nav">
+
+<div id="navbar"></div>
+
+<main class="checkout container">
+
+    <div class="stepper">
+        <div class="step active" data-step="1"><span>1</span> Guest Details</div>
+        <div class="step-line"></div>
+        <div class="step" data-step="2"><span>2</span> Payment</div>
+        <div class="step-line"></div>
+        <div class="step" data-step="3"><span>3</span> Confirmation</div>
+    </div>
+
+    <div class="checkout-grid">
+
+        <div class="checkout-main">
+
+            <section class="panel card active" id="step1">
+                <h2>Guest Details</h2>
+                <p class="panel-sub">Tell us who is staying and when.</p>
+                <form id="detailsForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="guestName" class="form-control" placeholder="John Perera">
+                            <small class="error-text"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@email.com">
+                            <small class="error-text"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="0771234567">
+                            <small class="error-text"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>NIC / Passport</label>
+                            <input type="text" id="nic" class="form-control" placeholder="200012345678">
+                            <small class="error-text"></small>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Address</label>
+                        <input type="text" id="address" class="form-control" placeholder="No. 10, Main Street, Colombo">
+                        <small class="error-text"></small>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Check In</label>
+                            <input type="date" id="checkIn" class="form-control">
+                            <small class="error-text"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Check Out</label>
+                            <input type="date" id="checkOut" class="form-control">
+                            <small class="error-text"></small>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Guests</label>
+                        <div class="counter-input">
+                            <button type="button" id="minusGuest"><i class="fa-solid fa-minus"></i></button>
+                            <input type="number" id="guests" value="1" min="1" readonly>
+                            <button type="button" id="plusGuest"><i class="fa-solid fa-plus"></i></button>
+                            <span class="hint" id="capacityHint"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Special Requests (optional)</label>
+                        <textarea id="requests" class="form-control" placeholder="Late arrival, extra pillows, anniversary..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-block">Continue to Payment <i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </section>
+
+            <section class="panel card" id="step2">
+                <h2>Payment</h2>
+                <p class="panel-sub">Choose how you would like to pay.</p>
+
+                <div class="method-list">
+                    <label class="method active">
+                        <input type="radio" name="method" value="Cash" checked>
+                        <i class="fa-solid fa-hotel"></i>
+                        <div><strong>Pay at Hotel</strong><small>Pay when you check in</small></div>
+                    </label>
+                    <label class="method">
+                        <input type="radio" name="method" value="Card">
+                        <i class="fa-regular fa-credit-card"></i>
+                        <div><strong>Card</strong><small>Visa, Master, Amex</small></div>
+                    </label>
+                    <label class="method">
+                        <input type="radio" name="method" value="Bank Transfer">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <div><strong>Bank Transfer</strong><small>Send before arrival</small></div>
+                    </label>
+                </div>
+
+                <div class="pay-option" id="payOption">
+                    <label><input type="radio" name="amountType" value="advance" checked> Pay 30% advance now</label>
+                    <label><input type="radio" name="amountType" value="full"> Pay full amount now</label>
+                </div>
+
+                <div class="method-box" id="cardBox">
+                    <p class="demo-note"><i class="fa-solid fa-lock"></i> Demo payment. Card details are checked in the browser only and never saved.</p>
+                    <div class="form-group">
+                        <label>Name on Card</label>
+                        <input type="text" id="cardName" class="form-control" placeholder="JOHN PERERA">
+                        <small class="error-text"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Card Number</label>
+                        <input type="text" id="cardNumber" class="form-control" placeholder="4242 4242 4242 4242" maxlength="19">
+                        <small class="error-text"></small>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Expiry (MM/YY)</label>
+                            <input type="text" id="cardExpiry" class="form-control" placeholder="08/28" maxlength="5">
+                            <small class="error-text"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>CVV</label>
+                            <input type="password" id="cardCvv" class="form-control" placeholder="123" maxlength="4">
+                            <small class="error-text"></small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="method-box" id="bankBox">
+                    <div class="bank-details">
+                        <p><span>Bank</span><strong>Commercial Bank - Galle</strong></p>
+                        <p><span>Account Name</span><strong>The Regency Hotel (Pvt) Ltd</strong></p>
+                        <p><span>Account No</span><strong>8001 2345 6789</strong></p>
+                        <p><span>Reference</span><strong>Your booking number</strong></p>
+                    </div>
+                </div>
+
+                <div class="panel-actions">
+                    <button type="button" class="btn btn-light" id="backBtn"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                    <button type="button" class="btn btn-gold" id="confirmBtn">Confirm Booking</button>
+                </div>
+            </section>
+
+            <section class="panel card" id="step3">
+                <div class="success">
+                    <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+                    <h2>Booking Confirmed!</h2>
+                    <p>Thank you for choosing The Regency. Your booking number is</p>
+                    <div class="ref" id="bookingRef">#REG-0000</div>
+                    <div class="success-details" id="successDetails"></div>
+                    <div class="panel-actions center">
+                        <a href="userbookings.html" class="btn btn-gold">View My Bookings</a>
+                        <a href="home.html" class="btn btn-light">Back to Home</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="summary card" id="summary">
+            <div class="summary-img"><img id="sumImage" src="../assets/images/10.jpg" alt="Room"></div>
+            <div class="summary-body">
+                <h3 id="sumTitle">Loading room...</h3>
+                <p class="sum-meta" id="sumMeta"></p>
+                <div class="sum-dates">
+                    <div><small>Check In</small><strong id="sumIn">-</strong></div>
+                    <i class="fa-solid fa-arrow-right"></i>
+                    <div><small>Check Out</small><strong id="sumOut">-</strong></div>
+                </div>
+                <div class="sum-row"><span id="sumNightsLabel">0 nights</span><span id="sumSubtotal">Rs. 0</span></div>
+                <div class="sum-row"><span>Service & Tax (10%)</span><span id="sumTax">Rs. 0</span></div>
+                <div class="sum-total"><span>Total</span><span id="sumTotal">Rs. 0</span></div>
+                <div class="sum-row due"><span>Due now</span><span id="sumDue">Rs. 0</span></div>
+                <p class="sum-note"><i class="fa-solid fa-circle-info"></i> Free cancellation up to 48 hours before arrival.</p>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/booking.js"></script>
+</body>
+</html>

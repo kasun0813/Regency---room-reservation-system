@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/FAQ.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<section class="page-banner" style="background-image: url('../assets/images/8.jpg')">
+    <div>
+        <span class="eyebrow">Help Centre</span>
+        <h1>Frequently Asked Questions</h1>
+        <p>Quick answers about bookings, payments and your stay</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container faq-wrap">
+        <div class="faq-search card">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="faqSearch" placeholder="Search a question...">
+        </div>
+
+        <div class="faq-cats" id="faqCats">
+            <button class="cat active" onclick="selectCategory('all', this)">All</button>
+            <button class="cat" onclick="selectCategory('booking', this)">Booking</button>
+            <button class="cat" onclick="selectCategory('payment', this)">Payment</button>
+            <button class="cat" onclick="selectCategory('stay', this)">During Your Stay</button>
+            <button class="cat" onclick="selectCategory('account', this)">Account</button>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+
+        <div class="faq-help card">
+            <div>
+                <h3>Still have a question?</h3>
+                <p>Our team is happy to help you any time.</p>
+            </div>
+            <a href="contactus.html" class="btn btn-gold">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/FAQ.js"></script>
+</body>
+</html>

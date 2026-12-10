@@ -1,0 +1,225 @@
+.bookings-page {
+    padding: 130px 0 80px;
+    min-height: 80vh;
+}
+
+.page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.page-head h1 {
+    font-size: 42px;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.mini-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+}
+
+.mini-card i {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #f6eedb;
+    color: var(--gold-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.mini-card strong {
+    display: block;
+    font-size: 20px;
+    color: var(--dark);
+}
+
+.mini-card span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.tabs {
+    display: flex;
+    gap: 6px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 26px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    color: var(--muted);
+    position: relative;
+}
+
+.tab::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+}
+
+.tab.active {
+    color: var(--dark);
+    font-weight: 600;
+}
+
+.tab.active::after {
+    transform: scaleX(1);
+}
+
+.booking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.booking-card {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    overflow: hidden;
+    animation: fadeIn 0.4s ease;
+    transition: box-shadow 0.3s;
+}
+
+.booking-card:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.booking-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 200px;
+    object-fit: cover;
+}
+
+.booking-info {
+    padding: 24px 28px;
+}
+
+.booking-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.booking-top h3 {
+    font-size: 22px;
+}
+
+.booking-top small {
+    color: var(--muted);
+}
+
+.booking-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.booking-details small {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.booking-details strong {
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.booking-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+}
+
+.pay-info {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.pay-info .badge {
+    margin-left: 6px;
+}
+
+.booking-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-cancel {
+    background: transparent;
+    color: var(--red);
+    border-color: #f3c7c7;
+}
+
+.btn-cancel:hover {
+    background: var(--red);
+    color: var(--white);
+}
+
+.modal-sub {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+    .summary-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .booking-card {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-card img {
+        height: 200px;
+    }
+
+    .booking-details {
+        grid-template-columns: 1fr 1fr;
+    }
+}

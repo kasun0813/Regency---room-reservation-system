@@ -1,0 +1,134 @@
+.faq-wrap {
+    max-width: 860px;
+}
+
+.faq-search {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 6px 22px;
+    margin-bottom: 24px;
+}
+
+.faq-search i {
+    color: var(--gold);
+}
+
+.faq-search input {
+    flex: 1;
+    border: none;
+    padding: 14px 0;
+    font-family: inherit;
+    font-size: 15px;
+    background: transparent;
+}
+
+.faq-search input:focus {
+    outline: none;
+}
+
+.faq-cats {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.cat {
+    padding: 9px 20px;
+    border-radius: 30px;
+    border: 1.5px solid var(--border);
+    background: var(--white);
+    font-size: 13px;
+    transition: all 0.25s;
+}
+
+.cat:hover {
+    border-color: var(--gold);
+}
+
+.cat.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--white);
+}
+
+.faq-item {
+    background: var(--white);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 14px rgba(20, 24, 31, 0.05);
+    overflow: hidden;
+    border: 1.5px solid transparent;
+    transition: border 0.3s;
+}
+
+.faq-item.open {
+    border-color: var(--gold);
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background: none;
+    border: none;
+    padding: 20px 24px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.faq-question i {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--light);
+    color: var(--gold-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.faq-item.open .faq-question i {
+    transform: rotate(45deg);
+    background: var(--gold);
+    color: var(--white);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+}
+
+.faq-answer p {
+    padding: 0 24px 22px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.faq-help {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    margin-top: 40px;
+    background: var(--dark);
+    flex-wrap: wrap;
+}
+
+.faq-help h3 {
+    color: var(--white);
+}
+
+.faq-help p {
+    color: #b9bec7;
+    font-size: 14px;
+}

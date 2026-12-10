@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Regency Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/admin/admin.css">
+    <link rel="stylesheet" href="../../assets/css/admin/admindashboard.css">
+</head>
+<body class="admin">
+
+<aside id="sidebar"></aside>
+
+<div class="main">
+    <header id="topbar"></header>
+
+    <main class="content">
+        <div class="welcome">
+            <div>
+                <h2 id="welcomeText">Good day</h2>
+                <p>Here is what is happening at the hotel today.</p>
+            </div>
+            <div class="welcome-actions">
+                <a href="adminbookings.html?new=1" class="btn btn-gold btn-sm"><i class="fa-solid fa-plus"></i> New Booking</a>
+                <a href="adminrooms.html?new=1" class="btn btn-sm"><i class="fa-solid fa-bed"></i> Add Room</a>
+            </div>
+        </div>
+
+        <div class="stat-grid">
+            <div class="stat-card"><div class="icon"><i class="fa-solid fa-sack-dollar"></i></div><div><strong id="statRevenue">-</strong><span>Payments Collected</span></div></div>
+            <div class="stat-card"><div class="icon blue"><i class="fa-solid fa-calendar-check"></i></div><div><strong id="statBookings">-</strong><span>Total Bookings</span></div></div>
+            <div class="stat-card"><div class="icon green"><i class="fa-solid fa-bed"></i></div><div><strong id="statOccupancy">-</strong><span>Occupied Today</span></div></div>
+            <div class="stat-card"><div class="icon red"><i class="fa-solid fa-users"></i></div><div><strong id="statUsers">-</strong><span>Registered Guests</span></div></div>
+        </div>
+
+        <div class="dash-grid">
+            <div class="panel-box">
+                <h3>Booking Value - Last 6 Months <span class="count-pill" id="revenueTotal"></span></h3>
+                <div class="bar-chart" id="revenueChart"></div>
+                <div class="bar-labels" id="revenueLabels"></div>
+            </div>
+            <div class="panel-box">
+                <h3>Bookings by Status</h3>
+                <div id="statusChart" class="status-chart"></div>
+            </div>
+        </div>
+
+        <div class="dash-grid three">
+            <div class="panel-box">
+                <h3>Today's Arrivals <span class="count-pill" id="arrivalCount">0</span></h3>
+                <div id="arrivals" class="mini-list"></div>
+            </div>
+            <div class="panel-box">
+                <h3>Today's Departures <span class="count-pill" id="departureCount">0</span></h3>
+                <div id="departures" class="mini-list"></div>
+            </div>
+            <div class="panel-box">
+                <h3>Room Status</h3>
+                <div class="room-status" id="roomStatus"></div>
+            </div>
+        </div>
+
+        <div class="dash-grid">
+            <div class="panel-box">
+                <h3>Recent Bookings <a href="adminbookings.html">View all</a></h3>
+                <div class="table-wrap flat">
+                    <table>
+                        <thead><tr><th>Booking</th><th>Guest</th><th>Room</th><th>Dates</th><th>Status</th></tr></thead>
+                        <tbody id="recentBody"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="panel-box">
+                <h3>Latest Reviews <a href="adminfeedback.html">View all</a></h3>
+                <div class="rating-summary">
+                    <strong id="avgRating">0.0</strong>
+                    <div><div class="gold-stars" id="avgStars"></div><small id="reviewCount">0 reviews</small></div>
+                </div>
+                <div id="latestReviews"></div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/admin/admin.js"></script>
+<script src="../../assets/js/admin/admindashboard.js"></script>
+</body>
+</html>

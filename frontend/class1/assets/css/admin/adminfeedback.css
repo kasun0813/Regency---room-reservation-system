@@ -1,0 +1,160 @@
+.fb-top {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.rating-box, .contact-box {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.rating-box strong {
+    font-family: "Playfair Display", serif;
+    font-size: 52px;
+    color: var(--dark);
+    line-height: 1;
+}
+
+.gold-stars {
+    color: var(--gold);
+    margin: 6px 0;
+}
+
+.rating-box small, .contact-box small {
+    color: var(--muted);
+}
+
+.contact-box i {
+    font-size: 28px;
+    color: var(--gold);
+}
+
+.contact-box strong {
+    font-size: 34px;
+    color: var(--dark);
+}
+
+.break-row {
+    display: grid;
+    grid-template-columns: 50px 1fr 36px;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.break-row i {
+    color: var(--gold);
+}
+
+.break-track {
+    height: 8px;
+    background: #f1f2f4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.break-fill {
+    height: 100%;
+    background: var(--gold);
+    border-radius: 8px;
+}
+
+.break-row span:last-child {
+    text-align: right;
+    color: var(--muted);
+}
+
+.fb-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.fb-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: 0 4px 14px rgba(20, 24, 31, 0.05);
+    display: flex;
+    flex-direction: column;
+    animation: pop 0.35s ease;
+    border-top: 3px solid var(--gold);
+}
+
+.fb-card.contact {
+    border-top-color: var(--blue);
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.fb-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.fb-head .avatar {
+    width: 40px;
+    height: 40px;
+}
+
+.fb-head strong {
+    display: block;
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.fb-head small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.fb-card p {
+    flex: 1;
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 16px;
+}
+
+.fb-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f0f1f4;
+    padding-top: 12px;
+}
+
+.fb-foot .actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .fb-top {
+        grid-template-columns: 1fr;
+    }
+}
+
+.fb-date {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 4px;
+}

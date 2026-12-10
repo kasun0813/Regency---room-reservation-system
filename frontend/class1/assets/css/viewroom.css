@@ -1,0 +1,197 @@
+.date-note {
+    display: none;
+    background: #f6eedb;
+    border-left: 4px solid var(--gold);
+    padding: 14px 20px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.date-note.show {
+    display: block;
+}
+
+.filter-bar {
+    display: grid;
+    grid-template-columns: 1fr 180px 220px;
+    gap: 16px;
+    padding: 18px;
+    margin-bottom: 24px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box i {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+}
+
+.search-box input {
+    width: 100%;
+    height: 100%;
+    padding: 13px 16px 13px 44px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.filter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 9px 22px;
+    border-radius: 30px;
+    border: 1.5px solid var(--border);
+    background: var(--white);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.25s;
+}
+
+.tab-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.tab-btn.active {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: var(--white);
+}
+
+.price-filter {
+    min-width: 260px;
+}
+
+.price-filter label {
+    font-size: 13px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.price-filter strong {
+    color: var(--gold-dark);
+}
+
+.price-filter input {
+    width: 100%;
+    accent-color: var(--gold);
+}
+
+.result-count {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.room-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.room-card.not-available .room-img img {
+    filter: grayscale(0.7);
+}
+
+.sold-out {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: var(--red);
+    color: var(--white);
+    font-size: 11px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+}
+
+.room-modal {
+    max-width: 760px;
+    padding: 0;
+}
+
+.room-modal .modal-close {
+    z-index: 2;
+}
+
+.modal-img {
+    height: 320px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 18px 18px 0 0;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-body h3 {
+    font-size: 30px;
+}
+
+.modal-price {
+    font-size: 22px;
+    color: var(--gold-dark);
+    font-weight: 600;
+    margin: 6px 0 16px;
+}
+
+.modal-price small {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+.modal-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.modal-features div {
+    background: var(--light);
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.modal-features i {
+    color: var(--gold);
+    margin-right: 6px;
+}
+
+@media (max-width: 800px) {
+    .filter-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-features {
+        grid-template-columns: 1fr 1fr;
+    }
+}

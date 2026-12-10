@@ -1,0 +1,262 @@
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.story-text h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.signature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 26px;
+}
+
+.signature img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.signature strong {
+    display: block;
+    color: var(--dark);
+}
+
+.signature span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.story-img {
+    position: relative;
+}
+
+.story-img img {
+    border-radius: var(--radius);
+    height: 460px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.year-badge {
+    position: absolute;
+    left: -30px;
+    bottom: 30px;
+    background: var(--gold);
+    color: var(--white);
+    padding: 22px 26px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: var(--shadow-lg);
+}
+
+.year-badge strong {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+}
+
+.year-badge span {
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.numbers {
+    background: var(--dark);
+    padding: 70px 0;
+}
+
+.numbers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.numbers strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 46px;
+    color: var(--gold);
+}
+
+.numbers span {
+    color: #b9bec7;
+    font-size: 14px;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.value {
+    padding: 36px 30px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.value:hover {
+    transform: translateY(-6px);
+}
+
+.value i {
+    font-size: 34px;
+    color: var(--gold);
+    margin-bottom: 16px;
+}
+
+.value h3 {
+    margin-bottom: 10px;
+}
+
+.value p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.team-section {
+    background: var(--white);
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.member {
+    text-align: center;
+}
+
+.member img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    filter: grayscale(0.4);
+    transition: filter 0.4s;
+}
+
+.member:hover img {
+    filter: grayscale(0);
+}
+
+.member span {
+    font-size: 13px;
+    color: var(--gold-dark);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 220px;
+    gap: 14px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: zoom-in;
+    transition: transform 0.4s, opacity 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.gallery .wide {
+    grid-column: span 2;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 12, 16, 0.94);
+    z-index: 3000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 85%;
+    max-height: 85vh;
+    border-radius: 10px;
+    animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.lb-btn {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: var(--white);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.lb-btn:hover {
+    background: var(--gold);
+}
+
+.lb-close {
+    top: 24px;
+    right: 24px;
+}
+
+.lb-prev {
+    left: 24px;
+}
+
+.lb-next {
+    right: 24px;
+}
+
+@media (max-width: 900px) {
+    .story, .values, .team {
+        grid-template-columns: 1fr;
+    }
+
+    .numbers-grid, .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .year-badge {
+        left: 16px;
+    }
+}

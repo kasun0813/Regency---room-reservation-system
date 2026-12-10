@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/register.css">
+</head>
+<body>
+
+<div class="auth-page">
+    <div class="auth-image" style="background-image: url('../assets/images/11.jpg')">
+        <a href="home.html" class="logo">THE <span>REGENCY</span></a>
+        <div class="auth-quote">
+            <h2>Join The Regency</h2>
+            <p>Create an account to book faster and track all your stays.</p>
+            <ul class="perks">
+                <li><i class="fa-solid fa-check"></i> Best price when booking direct</li>
+                <li><i class="fa-solid fa-check"></i> Manage and cancel bookings online</li>
+                <li><i class="fa-solid fa-check"></i> Share feedback after your stay</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="auth-form-side">
+        <div class="auth-box">
+            <a href="home.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to home</a>
+            <h1>Create Account</h1>
+            <p class="auth-sub">It only takes a minute.</p>
+
+            <form id="registerForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" id="firstName" class="form-control" placeholder="John">
+                        <small class="error-text"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" id="lastName" class="form-control" placeholder="Perera">
+                        <small class="error-text"></small>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="you@email.com">
+                    <small class="error-text"></small>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="password" class="form-control" placeholder="At least 6 characters">
+                        <button type="button" class="toggle-pass" data-target="password"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                    <div class="strength"><span id="strengthBar"></span></div>
+                    <small class="strength-text" id="strengthText"></small>
+                    <small class="error-text"></small>
+                </div>
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <div class="input-icon">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="confirmPassword" class="form-control" placeholder="Repeat password">
+                        <button type="button" class="toggle-pass" data-target="confirmPassword"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                    <small class="error-text"></small>
+                </div>
+                <div class="form-group terms">
+                    <label><input type="checkbox" id="terms"> I agree to the hotel terms and privacy policy</label>
+                    <small class="error-text"></small>
+                </div>
+                <button type="submit" class="btn btn-gold btn-block" id="registerBtn">Create Account</button>
+            </form>
+
+            <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+        </div>
+    </div>
+</div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Regency Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/admin/admin.css">
+    <link rel="stylesheet" href="../../assets/css/admin/adminfeedback.css">
+</head>
+<body class="admin">
+
+<aside id="sidebar"></aside>
+
+<div class="main">
+    <header id="topbar"></header>
+
+    <main class="content">
+        <div class="fb-top">
+            <div class="panel-box rating-box">
+                <strong id="avgRating">0.0</strong>
+                <div class="gold-stars" id="avgStars"></div>
+                <small id="reviewTotal">0 reviews</small>
+            </div>
+            <div class="panel-box">
+                <h3>Rating Breakdown</h3>
+                <div id="breakdown"></div>
+            </div>
+            <div class="panel-box contact-box">
+                <i class="fa-regular fa-envelope"></i>
+                <strong id="contactCount">0</strong>
+                <small>Contact messages</small>
+            </div>
+        </div>
+
+        <div class="toolbar">
+            <div class="toolbar-left">
+                <div class="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search messages...">
+                </div>
+                <select id="typeFilter">
+                    <option value="all">All feedback</option>
+                    <option value="review">Reviews only</option>
+                    <option value="contact">Contact messages</option>
+                </select>
+                <select id="ratingFilter">
+                    <option value="0">Any rating</option>
+                    <option value="5">5 stars</option>
+                    <option value="4">4 stars</option>
+                    <option value="3">3 stars</option>
+                    <option value="2">2 stars</option>
+                    <option value="1">1 star</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="fb-grid" id="feedbackGrid"></div>
+    </main>
+</div>
+
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/admin/admin.js"></script>
+<script src="../../assets/js/admin/adminfeedback.js"></script>
+</body>
+</html>

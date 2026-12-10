@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/usereditprofile.css">
+</head>
+<body class="solid-nav">
+
+<div id="navbar"></div>
+
+<main class="container edit-page">
+    <a href="userprofile.html" class="back"><i class="fa-solid fa-arrow-left"></i> Back to profile</a>
+    <h1>Account Settings</h1>
+
+    <div class="edit-grid">
+        <nav class="side-menu card">
+            <button class="side-link active" onclick="showPanel('personal', this)"><i class="fa-regular fa-user"></i> Personal Info</button>
+            <button class="side-link" onclick="showPanel('security', this)"><i class="fa-solid fa-shield-halved"></i> Password</button>
+        </nav>
+
+        <div>
+            <section class="edit-panel card active" id="personal">
+                <div class="panel-top">
+                    <div class="avatar-lg" id="avatar">U</div>
+                    <div>
+                        <h2>Personal Info</h2>
+                        <p>Update your name and contact number.</p>
+                    </div>
+                </div>
+                <form id="profileForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" id="firstName" class="form-control">
+                            <small class="error-text"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" id="lastName" class="form-control">
+                            <small class="error-text"></small>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email" class="form-control" disabled>
+                        <small class="hint">Email cannot be changed because it is used to sign in.</small>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="0771234567">
+                        <small class="error-text"></small>
+                    </div>
+                    <button type="submit" class="btn btn-gold" id="saveBtn">Save Changes</button>
+                </form>
+            </section>
+
+            <section class="edit-panel card" id="security">
+                <h2>Change Password</h2>
+                <p class="panel-sub">Use at least 6 characters. You will stay signed in.</p>
+                <form id="passwordForm" novalidate>
+                    <div class="form-group">
+                        <label>New Password</label>
+                        <input type="password" id="password" class="form-control" autocomplete="new-password">
+                        <small class="error-text"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm New Password</label>
+                        <input type="password" id="confirmPassword" class="form-control" autocomplete="new-password">
+                        <small class="error-text"></small>
+                    </div>
+                    <label class="show-pass"><input type="checkbox" id="showPass"> Show passwords</label>
+                    <button type="submit" class="btn btn-gold" id="passBtn">Update Password</button>
+                </form>
+            </section>
+        </div>
+    </div>
+</main>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/usereditprofile.js"></script>
+</body>
+</html>

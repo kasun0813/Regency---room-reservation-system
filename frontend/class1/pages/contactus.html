@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Regency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/contactUs.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<section class="page-banner" style="background-image: url('../assets/images/4.jpg')">
+    <div>
+        <span class="eyebrow">Get In Touch</span>
+        <h1>Contact Us</h1>
+        <p>We usually reply within a few hours</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="info-cards">
+            <div class="info-card card"><i class="fa-solid fa-location-dot"></i><h4>Visit Us</h4><p>21 Beach Road, Galle<br>Sri Lanka</p></div>
+            <div class="info-card card"><i class="fa-solid fa-phone"></i><h4>Call Us</h4><p>+94 91 222 3344<br>+94 77 123 4567</p></div>
+            <div class="info-card card"><i class="fa-regular fa-envelope"></i><h4>Email Us</h4><p>stay@theregency.lk<br>events@theregency.lk</p></div>
+            <div class="info-card card"><i class="fa-regular fa-clock"></i><h4>Front Desk</h4><p>Open 24 hours<br>7 days a week</p></div>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-form card">
+                <h2>Send a Message</h2>
+                <p class="sub">Questions about rooms, events or special requests? Write to us.</p>
+                <form id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="John Perera">
+                            <small class="error-text"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="you@email.com">
+                            <small class="error-text"></small>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <select id="subject" class="form-control">
+                            <option>General Question</option>
+                            <option>Room Reservation</option>
+                            <option>Events & Weddings</option>
+                            <option>Complaint</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea id="message" class="form-control" maxlength="500" placeholder="How can we help?"></textarea>
+                        <div class="char-count"><span id="charCount">0</span> / 500</div>
+                        <small class="error-text"></small>
+                    </div>
+                    <button type="submit" class="btn btn-gold" id="sendBtn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+            <div class="contact-side">
+                <img src="../assets/images/3.jpg" alt="Reception">
+                <div class="side-text">
+                    <h3>We're here to help</h3>
+                    <p>Our reception team can help with airport transfers, tours around Galle Fort, restaurant bookings and more.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer"></div>
+
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/contactus.js"></script>
+</body>
+</html>

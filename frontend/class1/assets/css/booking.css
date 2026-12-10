@@ -1,0 +1,390 @@
+.checkout {
+    padding: 130px 0 80px;
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 40px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.step span {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    transition: all 0.3s;
+}
+
+.step.active {
+    color: var(--dark);
+}
+
+.step.active span {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--white);
+}
+
+.step.done span {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--white);
+}
+
+.step-line {
+    width: 80px;
+    height: 2px;
+    background: var(--border);
+}
+
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 30px;
+    align-items: start;
+}
+
+.panel {
+    padding: 36px;
+    display: none;
+    animation: slideIn 0.4s ease;
+}
+
+.panel.active {
+    display: block;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.panel h2 {
+    font-size: 30px;
+}
+
+.panel-sub {
+    color: var(--muted);
+    margin-bottom: 26px;
+}
+
+.counter-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.counter-input button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border);
+    background: var(--white);
+    transition: all 0.2s;
+}
+
+.counter-input button:hover {
+    background: var(--gold);
+    color: var(--white);
+    border-color: var(--gold);
+}
+
+.counter-input input {
+    width: 60px;
+    text-align: center;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    background: transparent;
+    font-family: inherit;
+}
+
+.hint {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.method-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.method {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.method input {
+    display: none;
+}
+
+.method i {
+    font-size: 22px;
+    color: var(--gold);
+}
+
+.method strong {
+    display: block;
+    font-size: 14px;
+}
+
+.method small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.method.active {
+    border-color: var(--gold);
+    background: #fbf7ee;
+}
+
+.pay-option {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.pay-option input {
+    accent-color: var(--gold);
+    margin-right: 6px;
+}
+
+.method-box {
+    display: none;
+    border-top: 1px solid var(--border);
+    padding-top: 22px;
+    margin-bottom: 10px;
+}
+
+.method-box.show {
+    display: block;
+    animation: slideIn 0.3s ease;
+}
+
+.demo-note {
+    background: #eef4ff;
+    color: var(--blue);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.bank-details p {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 14px;
+}
+
+.bank-details span {
+    color: var(--muted);
+}
+
+.panel-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 26px;
+}
+
+.panel-actions.center {
+    justify-content: center;
+}
+
+.success {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.success-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: var(--green);
+    color: var(--white);
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0);
+    }
+    80% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.success p {
+    color: var(--muted);
+}
+
+.ref {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: var(--gold-dark);
+    margin: 10px 0 24px;
+}
+
+.success-details {
+    background: var(--light);
+    border-radius: 12px;
+    padding: 18px 24px;
+    text-align: left;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.success-details p {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.summary {
+    overflow: hidden;
+    position: sticky;
+    top: 100px;
+}
+
+.summary-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.summary-body {
+    padding: 24px;
+}
+
+.summary-body h3 {
+    font-size: 22px;
+}
+
+.sum-meta {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.sum-dates {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--light);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+}
+
+.sum-dates small {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sum-dates strong {
+    font-size: 14px;
+}
+
+.sum-dates i {
+    color: var(--gold);
+}
+
+.sum-row, .sum-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.sum-total {
+    border-top: 1px solid var(--border);
+    margin-top: 8px;
+    padding-top: 14px;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.sum-row.due {
+    color: var(--gold-dark);
+    font-weight: 600;
+}
+
+.sum-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 14px;
+}
+
+.sum-note i {
+    color: var(--gold);
+}
+
+@media (max-width: 960px) {
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary {
+        position: static;
+        order: -1;
+    }
+
+    .method-list {
+        grid-template-columns: 1fr;
+    }
+
+    .step-line {
+        width: 30px;
+    }
+
+    .step {
+        font-size: 0;
+    }
+}

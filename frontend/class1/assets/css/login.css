@@ -1,0 +1,148 @@
+.auth-page {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    min-height: 100vh;
+}
+
+.auth-image {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.auth-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 24, 31, 0.3), rgba(20, 24, 31, 0.85));
+}
+
+.auth-image > * {
+    position: relative;
+}
+
+.auth-quote h2 {
+    color: var(--white);
+    font-size: 44px;
+}
+
+.auth-quote p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 16px;
+}
+
+.auth-form-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+    background: var(--white);
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 420px;
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.back-link {
+    font-size: 13px;
+    color: var(--muted);
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.back-link:hover {
+    color: var(--gold);
+}
+
+.auth-box h1 {
+    font-size: 38px;
+}
+
+.auth-sub {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+.input-icon {
+    position: relative;
+}
+
+.input-icon > i {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+}
+
+.input-icon .form-control {
+    padding-left: 44px;
+}
+
+.toggle-pass {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.toggle-pass:hover {
+    color: var(--gold);
+}
+
+.auth-options {
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.auth-options input {
+    accent-color: var(--gold);
+    margin-right: 6px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.auth-switch a {
+    color: var(--gold-dark);
+    font-weight: 600;
+}
+
+@media (max-width: 860px) {
+    .auth-page {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-image {
+        min-height: 220px;
+    }
+
+    .auth-quote h2 {
+        font-size: 30px;
+    }
+}
