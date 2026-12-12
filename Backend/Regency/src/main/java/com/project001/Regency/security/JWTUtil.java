@@ -1,3 +1,4 @@
+
 package com.project001.Regency.security;
 
 import io.jsonwebtoken.Claims;
@@ -17,52 +18,61 @@ public class JWTUtil {
     @Value("${jwt.secret}")
     private String secret;
 
-    private final long EXPIRATION = 1000 * 60 * 60 * 24;
+    private static final long EXPIRATION = 1000L * 60 * 60 * 24;
 
     private Key getSignKey() {
-        return Keys.hmacShaKeyFor(secret.getBytes(StandardCharsets.UTF_8));
+        if (secret == null || secret.isBlank()) {
+            throw new IllegalStateException(
+                    "JWT_SECRET is missing. Configure it in the environment."
+            );
+        }
+
+        byte[] keyBytes = secret.getBytes(StandardCharsets.UTF_8);
+
+        if (keyBytes.length < 32) {
+            throw new IllegalStateException(
+                    "JWT_SECRET must be at least 32 bytes for HS256."
+            );
+        }
+
+        return Keys.hmacShaKeyFor(keyBytes);
     }
 
     public String generateToken(String email, String role) {
+        Date now = new Date();
 
         return Jwts.builder()
                 .setSubject(email)
                 .claim("role", role)
-                .setIssuedAt(new Date())
-                .setExpiration(
-                        new Date(System.currentTimeMillis() + EXPIRATION)
-                )
+                .setIssuedAt(now)
+                .setExpiration(new Date(now.getTime() + EXPIRATION))
                 .signWith(getSignKey(), SignatureAlgorithm.HS256)
                 .compact();
     }
 
     public String extractEmail(String token) {
-
         return extractAllClaims(token).getSubject();
     }
 
     public String extractRole(String token) {
-
         return extractAllClaims(token).get("role", String.class);
     }
 
     public boolean validateToken(String token, String email) {
+        try {
+            Claims claims = extractAllClaims(token);
 
-        final String extractedEmail = extractEmail(token);
-
-        return extractedEmail.equals(email)
-                && !isTokenExpired(token);
-    }
-
-    private boolean isTokenExpired(String token) {
-
-        return extractAllClaims(token)
-                .getExpiration()
-                .before(new Date());
+            return email != null
+                    && email.equals(claims.getSubject())
+                    && claims.getExpiration() != null
+                    && claims.getExpiration().after(new Date());
+        } catch (io.jsonwebtoken.JwtException
+                 | IllegalArgumentException e) {
+            return false;
+        }
     }
 
     private Claims extractAllClaims(String token) {
-
         return Jwts.parserBuilder()
                 .setSigningKey(getSignKey())
                 .build()
