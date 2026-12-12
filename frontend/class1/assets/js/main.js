@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:8081/api";
+const SERVER_URL = "https://regency-room-reservation-system.onrender.com";
+const API_URL = SERVER_URL + "/api";
 
 const isAdminPage = window.location.pathname.includes("/admin/");
 const ROOT_PATH = isAdminPage ? "../../" : "../";
@@ -115,6 +116,9 @@ function getRoomImage(room) {
     }
     if (url.startsWith("http")) {
         return url;
+    }
+    if (url.startsWith("/uploads") || url.startsWith("uploads/")) {
+        return SERVER_URL + "/" + url.replace(/^\//, "");
     }
     return ROOT_PATH + url;
 }
